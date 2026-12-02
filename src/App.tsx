@@ -1,19 +1,39 @@
-import { Button } from "@/components/ui/button"
+import { NavLink, Outlet } from "react-router-dom"
+
+import { cn } from "@/lib/utils"
+
+const links = [
+  { to: "/", label: "Home", end: true },
+  { to: "/products", label: "Products", end: false },
+]
 
 export function App() {
   return (
-    <div className="flex min-h-svh p-6">
-      <div className="flex max-w-md min-w-0 flex-col gap-4 text-sm leading-loose">
-        <div>
-          <h1 className="font-medium">Project ready!</h1>
-          <p>You may now add components and start building.</p>
-          <p>We&apos;ve already added the button component for you.</p>
-          <Button className="mt-2">Button</Button>
-        </div>
-        <div className="font-mono text-xs text-muted-foreground">
-          (Press <kbd>d</kbd> to toggle dark mode)
-        </div>
-      </div>
+    <div className="min-h-svh">
+      <header className="border-b">
+        <nav className="mx-auto flex max-w-4xl gap-2 p-4">
+          {links.map((link) => (
+            <NavLink
+              key={link.to}
+              to={link.to}
+              end={link.end}
+              className={({ isActive }) =>
+                cn(
+                  "rounded-4xl px-3 py-1.5 text-sm font-medium transition-colors",
+                  isActive
+                    ? "bg-primary text-primary-foreground"
+                    : "text-muted-foreground hover:bg-muted hover:text-foreground"
+                )
+              }
+            >
+              {link.label}
+            </NavLink>
+          ))}
+        </nav>
+      </header>
+      <main className="mx-auto max-w-4xl p-6">
+        <Outlet />
+      </main>
     </div>
   )
 }
