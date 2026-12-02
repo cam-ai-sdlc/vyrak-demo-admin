@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Mouse",
+    "pricing": 24.99
+  },
+  {
+    "id": 2,
+    "name": "Wired Mouse",
+    "pricing": 12.5
+  },
+  {
+    "id": 3,
+    "name": "Mechanical Keyboard",
+    "pricing": 89
+  },
+  {
+    "id": 4,
+    "name": "Wireless Keyboard",
+    "pricing": 59.95
+  },
+  {
+    "id": 5,
+    "name": "USB-C Hub",
+    "pricing": 39.9
+  },
+  {
+    "id": 6,
+    "name": "HDMI Cable",
+    "pricing": 9.99
+  },
+  {
+    "id": 7,
+    "name": "Laptop Stand",
+    "pricing": 34.5
+  },
+  {
+    "id": 8,
+    "name": "Monitor 27 inch",
+    "pricing": 279
+  },
+  {
+    "id": 9,
+    "name": "Monitor Arm",
+    "pricing": 119.99
+  },
+  {
+    "id": 10,
+    "name": "Webcam HD",
+    "pricing": 64.25
+  },
+  {
+    "id": 11,
+    "name": "Noise Cancelling Headphones",
+    "pricing": 199
+  },
+  {
+    "id": 12,
+    "name": "Wireless Earbuds",
+    "pricing": 79.99
+  },
+  {
+    "id": 13,
+    "name": "Bluetooth Speaker",
+    "pricing": 49.5
+  },
+  {
+    "id": 14,
+    "name": "Desk Lamp",
+    "pricing": 29.99
+  },
+  {
+    "id": 15,
+    "name": "Office Chair",
+    "pricing": 249
+  },
+  {
+    "id": 16,
+    "name": "Standing Desk",
+    "pricing": 599
+  },
+  {
+    "id": 17,
+    "name": "Notebook A5",
+    "pricing": 4.75
+  },
+  {
+    "id": 18,
+    "name": "Notebook A4",
+    "pricing": 6.25
+  },
+  {
+    "id": 19,
+    "name": "Ballpoint Pen",
+    "pricing": 1.5
+  },
+  {
+    "id": 20,
+    "name": "Gel Pen",
+    "pricing": 1.75
+  },
+  {
+    "id": 21,
+    "name": "Fountain Pen",
+    "pricing": 22
+  },
+  {
+    "id": 22,
+    "name": "Highlighter Set",
+    "pricing": 8.4
+  },
+  {
+    "id": 23,
+    "name": "Sticky Notes",
+    "pricing": 3.2
+  },
+  {
+    "id": 24,
+    "name": "Desk Organizer",
+    "pricing": 18
+  },
+  {
+    "id": 25,
+    "name": "Paper Shredder",
+    "pricing": 89.99
+  },
+  {
+    "id": 26,
+    "name": "Label Maker",
+    "pricing": 45
+  },
+  {
+    "id": 27,
+    "name": "Laser Printer",
+    "pricing": 189
+  },
+  {
+    "id": 28,
+    "name": "Ink Cartridge",
+    "pricing": 35.5
+  },
+  {
+    "id": 29,
+    "name": "Toner Cartridge",
+    "pricing": 79
+  },
+  {
+    "id": 30,
+    "name": "Printer Paper",
+    "pricing": 7.99
+  },
+  {
+    "id": 31,
+    "name": "External SSD 1TB",
+    "pricing": 109
+  },
+  {
+    "id": 32,
+    "name": "External HDD 2TB",
+    "pricing": 64.99
+  },
+  {
+    "id": 33,
+    "name": "USB Flash Drive 64GB",
+    "pricing": 12.99
+  },
+  {
+    "id": 34,
+    "name": "SD Card 128GB",
+    "pricing": 19.5
+  },
+  {
+    "id": 35,
+    "name": "Power Bank",
+    "pricing": 27.99
+  },
+  {
+    "id": 36,
+    "name": "Phone Charger",
+    "pricing": 15
+  },
+  {
+    "id": 37,
+    "name": "Charging Cable",
+    "pricing": 8.5
+  },
+  {
+    "id": 38,
+    "name": "Surge Protector",
+    "pricing": 21.75
+  },
+  {
+    "id": 39,
+    "name": "Wi-Fi Router",
+    "pricing": 69
+  },
+  {
+    "id": 40,
+    "name": "Ethernet Cable",
+    "pricing": 6.5
+  },
+  {
+    "id": 41,
+    "name": "Smart Plug",
+    "pricing": 17.99
+  },
+  {
+    "id": 42,
+    "name": "Mouse Pad",
+    "pricing": 9.25
+  },
+  {
+    "id": 43,
+    "name": "Wrist Rest",
+    "pricing": 14
+  },
+  {
+    "id": 44,
+    "name": "Whiteboard",
+    "pricing": 75
+  },
+  {
+    "id": 45,
+    "name": "Dry Erase Markers",
+    "pricing": 11.5
+  },
+  {
+    "id": 46,
+    "name": "Stapler",
+    "pricing": 6.99
+  },
+  {
+    "id": 47,
+    "name": "Paper Clips",
+    "pricing": 1.25
+  },
+  {
+    "id": 48,
+    "name": "Desk Fan",
+    "pricing": 32
+  },
+  {
+    "id": 49,
+    "name": "Backpack",
+    "pricing": 54.9
+  },
+  {
+    "id": 50,
+    "name": "Laptop Sleeve",
+    "pricing": 26
+  }
+]
